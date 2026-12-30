@@ -1,5 +1,3 @@
-// `package.json` with old dependencies
-
 {
   "name": "vulnerable-app",
   "version": "1.0.0",

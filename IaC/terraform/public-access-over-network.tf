@@ -38,3 +38,4 @@ resource "google_compute_instance" "example" {
       # Ephemeral public IP
     }
   }
+}
